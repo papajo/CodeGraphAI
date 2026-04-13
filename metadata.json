@@ -1,0 +1,6 @@
+{
+  "name": "CodeGraph AI",
+  "description": "Visualize your code structure as an interactive graph using AI. Analyze functions, classes, and dependencies with interactive force-directed graphs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
